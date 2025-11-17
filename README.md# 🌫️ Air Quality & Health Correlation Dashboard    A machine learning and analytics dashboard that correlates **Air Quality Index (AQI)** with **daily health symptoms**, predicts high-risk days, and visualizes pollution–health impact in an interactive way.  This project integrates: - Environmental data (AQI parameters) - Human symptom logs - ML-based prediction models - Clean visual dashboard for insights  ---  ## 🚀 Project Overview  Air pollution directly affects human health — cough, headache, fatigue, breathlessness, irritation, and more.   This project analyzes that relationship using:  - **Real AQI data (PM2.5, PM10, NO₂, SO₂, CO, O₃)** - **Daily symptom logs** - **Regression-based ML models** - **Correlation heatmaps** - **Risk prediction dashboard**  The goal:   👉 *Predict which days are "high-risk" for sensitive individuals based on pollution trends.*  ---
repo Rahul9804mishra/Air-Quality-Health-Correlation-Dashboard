@@ -1,0 +1,27 @@
+# 🌫️ Air Quality & Health Correlation Dashboard  
+
+A machine learning and analytics dashboard that correlates **Air Quality Index (AQI)** with **daily health symptoms**, predicts high-risk days, and visualizes pollution–health impact in an interactive way.
+
+This project integrates:
+- Environmental data (AQI parameters)
+- Human symptom logs
+- ML-based prediction models
+- Clean visual dashboard for insights
+
+---
+
+## 🚀 Project Overview
+
+Air pollution directly affects human health — cough, headache, fatigue, breathlessness, irritation, and more.  
+This project analyzes that relationship using:
+
+- **Real AQI data (PM2.5, PM10, NO₂, SO₂, CO, O₃)**
+- **Daily symptom logs**
+- **Regression-based ML models**
+- **Correlation heatmaps**
+- **Risk prediction dashboard**
+
+The goal:  
+👉 *Predict which days are "high-risk" for sensitive individuals based on pollution trends.*
+
+---
