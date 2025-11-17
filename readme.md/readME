@@ -1,0 +1,27 @@
+# Air Quality & Health Correlation Dashboard
+
+## Objective
+This project analyzes the relationship between **Air Quality Index (AQI)** and **health symptoms** (such as cough, chest pain, breathing issues, and headache). It uses **regression** and **correlation analysis** to:
+
+- Identify how strongly AQI is correlated with symptom severity.
+- Predict symptom severity from AQI and other pollutants.
+- Highlight **high-risk days** for health based on predicted severity.
+- Visualize AQI and health trends using **Matplotlib (pyplot)**.
+- Provide an interactive dashboard using **Streamlit**.
+
+## Tech Stack
+- Python
+- Pandas, NumPy
+- Scikit-learn (Linear Regression)
+- Matplotlib (pyplot)
+- Streamlit
+- Joblib
+
+## Project Structure
+(then paste the folder structure from chat)
+
+## How to Run
+
+1. Install dependencies:
+   ```bash
+   pip install pandas numpy matplotlib scikit-learn streamlit joblib
